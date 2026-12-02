@@ -1,0 +1,91 @@
+{
+  "confusion_pairs": [
+    {
+      "true": "n02110185-Siberian_husky",
+      "pred": "n02109961-Eskimo_dog",
+      "count": 33,
+      "rate": 0.3587
+    },
+    {
+      "true": "n02111500-Great_Pyrenees",
+      "pred": "n02104029-kuvasz",
+      "count": 25,
+      "rate": 0.2212
+    },
+    {
+      "true": "n02090721-Irish_wolfhound",
+      "pred": "n02092002-Scottish_deerhound",
+      "count": 21,
+      "rate": 0.178
+    },
+    {
+      "true": "n02092002-Scottish_deerhound",
+      "pred": "n02090721-Irish_wolfhound",
+      "count": 20,
+      "rate": 0.1515
+    },
+    {
+      "true": "n02106030-collie",
+      "pred": "n02106166-Border_collie",
+      "count": 18,
+      "rate": 0.3396
+    },
+    {
+      "true": "n02113624-toy_poodle",
+      "pred": "n02113712-miniature_poodle",
+      "count": 18,
+      "rate": 0.3529
+    },
+    {
+      "true": "n02097658-silky_terrier",
+      "pred": "n02096294-Australian_terrier",
+      "count": 16,
+      "rate": 0.1928
+    },
+    {
+      "true": "n02108000-EntleBucher",
+      "pred": "n02107908-Appenzeller",
+      "count": 16,
+      "rate": 0.1569
+    },
+    {
+      "true": "n02086240-Shih-Tzu",
+      "pred": "n02098413-Lhasa",
+      "count": 15,
+      "rate": 0.1316
+    },
+    {
+      "true": "n02093428-American_Staffordshire_terrier",
+      "pred": "n02093256-Staffordshire_bullterrier",
+      "count": 15,
+      "rate": 0.2344
+    }
+  ],
+  "gradcam": {
+    "n02113712-miniature_poodle": {
+      "true": "n02113712-miniature_poodle",
+      "pred": "n02093256-Staffordshire_bullterrier",
+      "confidence_correct": false
+    },
+    "n02113799-standard_poodle": {
+      "true": "n02113799-standard_poodle",
+      "pred": "n02093647-Bedlington_terrier",
+      "confidence_correct": false
+    },
+    "n02110185-Siberian_husky": {
+      "true": "n02110185-Siberian_husky",
+      "pred": "n02109961-Eskimo_dog",
+      "confidence_correct": false
+    },
+    "n02113624-toy_poodle": {
+      "true": "n02113624-toy_poodle",
+      "pred": "n02085936-Maltese_dog",
+      "confidence_correct": false
+    },
+    "n02093428-American_Staffordshire_terrier": {
+      "true": "n02093428-American_Staffordshire_terrier",
+      "pred": "n02087394-Rhodesian_ridgeback",
+      "confidence_correct": false
+    }
+  }
+}
